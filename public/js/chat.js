@@ -81,7 +81,7 @@
     saveOpenState(false);
   }
 
-  // The standalone full-page chat (chat.html) has no toggle/close button —
+  // The standalone full-page chat (ask.html) has no toggle/close button —
   // the panel is always open, so these are only wired up when present.
   if (toggle) {
     toggle.addEventListener('click', function () {
