@@ -70,21 +70,27 @@
 
   function openPanel(focusInput) {
     panel.hidden = false;
-    toggle.setAttribute('aria-expanded', 'true');
+    if (toggle) toggle.setAttribute('aria-expanded', 'true');
     saveOpenState(true);
     if (focusInput !== false) input.focus();
   }
 
   function closePanel() {
     panel.hidden = true;
-    toggle.setAttribute('aria-expanded', 'false');
+    if (toggle) toggle.setAttribute('aria-expanded', 'false');
     saveOpenState(false);
   }
 
-  toggle.addEventListener('click', function () {
-    if (panel.hidden) openPanel(); else closePanel();
-  });
-  closeBtn.addEventListener('click', closePanel);
+  // The standalone full-page chat (chat.html) has no toggle/close button —
+  // the panel is always open, so these are only wired up when present.
+  if (toggle) {
+    toggle.addEventListener('click', function () {
+      if (panel.hidden) openPanel(); else closePanel();
+    });
+  }
+  if (closeBtn) {
+    closeBtn.addEventListener('click', closePanel);
+  }
 
   function renderMessage(role, text) {
     var bubble = document.createElement('div');
