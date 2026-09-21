@@ -12,12 +12,17 @@ Linen         #f7f3ef
 html {
     box-sizing: border-box;
     font-size: 62.5%;  /* Set Default to 10px */
-    
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 *, *:before, *:after {
     box-sizing: inherit;
 
+}
+
+html, body {
+    overflow-x: hidden;
 }
 
 html {
