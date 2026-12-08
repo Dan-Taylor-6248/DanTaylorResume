@@ -1072,8 +1072,18 @@ footer a:hover {
 
 /* SKILLS Page
 --------------------------------------------*/
+/* Same treatment as the resume banner: 800px mobile variant, full-size
+   1493px desktop variant (no upscaled -1600), crop pulled up a little to
+   keep the presenter and both screens in frame. */
 .skills header::before {
-    background-image: url(../images/tech-banner-4.jpg);
+    background-image: url(../images/Gemini_Generated_Dan_Leading_Discussion_3-800.jpg);
+    background-position: center 25%;
+}
+
+@media screen and (min-width: 800px) {
+    .skills header::before {
+        background-image: url(../images/Gemini_Generated_Dan_Leading_Discussion_3-1493.jpg);
+    }
 }
 
 /* Mobile-first: each table row is a stacked card with CSS-generated
