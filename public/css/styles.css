@@ -259,6 +259,10 @@ nav[role="navigation"] {
         flex-wrap: wrap;
         gap: 8px 28px;
         flex-basis: auto;
+        /* same height as the resume page's download button, so the nav
+           bar (and the links in it) sit identically on every page */
+        min-height: 44px;
+        align-items: center;
         background: none;
         border-radius: 0;
         box-shadow: none;
@@ -329,13 +333,6 @@ nav[role="navigation"] {
     text-decoration: none;
 }
 
-/* On the resume page the download button sits at the far right of the
-   nav (after the links) once there's room, as in the design reference. */
-@media screen and (min-width: 651px) {
-    .nav-has-download .download-link {
-        order: 2;
-    }
-}
 
 /* LAYOUT
 --------------------------------------------*/
@@ -653,14 +650,10 @@ main.content-wrapper {
     }
 }
 
-.nav-has-download {
-    justify-content: space-between;
-}
-
-@media screen and (min-width: 651px) {
-    .nav-has-download {
-        justify-content: flex-end;
-    }
+/* Resume page: download button pushed to the far left; the links stay
+   on the right in the same spot as on every other page. */
+.nav-has-download .download-link {
+    margin-right: auto;
 }
 
 /* Profile
