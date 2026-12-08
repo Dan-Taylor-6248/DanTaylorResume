@@ -667,8 +667,18 @@ main.content-wrapper {
 
 /* Projects
 --------------------------------------------*/
+/* Same treatment as the resume/skills banners: 800px mobile variant,
+   full-size 1493px desktop variant, crop pulled up so the floating
+   timeline and both faces stay in frame. */
 .projects header::before {
-    background-image: url(../images/tech-banner-1.jpg);
+    background-image: url(../images/Gemini_Generated_Dan_Leading_Discussion_4-800.jpg);
+    background-position: center 20%;
+}
+
+@media screen and (min-width: 800px) {
+    .projects header::before {
+        background-image: url(../images/Gemini_Generated_Dan_Leading_Discussion_4-1493.jpg);
+    }
 }
 
 /* Projects become a grid of case-study cards: location/year as tag
