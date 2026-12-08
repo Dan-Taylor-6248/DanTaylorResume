@@ -640,18 +640,18 @@ main.content-wrapper {
 
 /* RESUME
 --------------------------------------------*/
-/* Source image is only 1248px wide, so the desktop variant is full size
-   (-1248) rather than an upscaled -1600. The banner is much wider than
-   the photo's 3:2 shape, so the crop is pulled up to keep the presenter's
-   face and the screen/whiteboard in frame. */
+/* Source image is only 1493px wide, so the desktop variant is full size
+   (-1493) rather than an upscaled -1600. The banner is wider than the
+   photo, so the crop is pulled up a little to keep the presenter's face
+   and the screen/whiteboard in frame. */
 .resume header::before {
-    background-image: url(../images/Gemini_Generated_Dan_Leading_Discussion_1-800.jpg);
-    background-position: center 25%;
+    background-image: url(../images/Gemini_Generated_Dan_Leading_Discussion_2-800.jpg);
+    background-position: center 30%;
 }
 
 @media screen and (min-width: 800px) {
     .resume header::before {
-        background-image: url(../images/Gemini_Generated_Dan_Leading_Discussion_1-1248.jpg);
+        background-image: url(../images/Gemini_Generated_Dan_Leading_Discussion_2-1493.jpg);
     }
 }
 
