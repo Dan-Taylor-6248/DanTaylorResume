@@ -1,13 +1,48 @@
-/* 
-COLOR PALETTE
+/*
+DESIGN TOKENS (design refresh, Dec 2026)
 
-Dark green    #3c8453
-Sandy beige   #bcaa96
-Dark gray     #222222
-Light gray    #d3d4d6
-Off-white     #f6f6f6
-Linen         #f7f3ef
+Ink           #1C2433   headings, strong text
+Body text     #3B4556
+Muted text    #5B6577
+Blue          #2563EB   links, primary buttons, accents
+Blue (hover)  #1D4ED8
+Blue tint     #EEF3FF   tags / soft badges
+Page bg       #F6F8FB
+Card bg       #FFFFFF
+Border        #E3E8F0
+Border strong #CBD5E1   outline buttons, inputs
+
+Headings: Plus Jakarta Sans. Body: Inter.
+Cards: 16-24px radius + soft shadow. Buttons/tags: pill (999px radius).
+
+Previous palette (pre-refresh, kept for reference):
+Dark green #3c8453, Sandy beige #bcaa96, Dark gray #222222,
+Light gray #d3d4d6, Off-white #f6f6f6, Linen #f7f3ef
 */
+
+:root {
+    --ink: #1C2433;
+    --text: #3B4556;
+    --muted: #5B6577;
+    --blue: #2563EB;
+    --blue-hover: #1D4ED8;
+    --blue-tint: #EEF3FF;
+    --page-bg: #F6F8FB;
+    --card-bg: #FFFFFF;
+    --border: #E3E8F0;
+    --border-strong: #CBD5E1;
+    --shadow: 0 1px 2px rgba(15, 23, 42, 0.05), 0 4px 16px rgba(15, 23, 42, 0.05);
+    --shadow-lg: 0 4px 12px rgba(15, 23, 42, 0.08), 0 16px 40px rgba(15, 23, 42, 0.12);
+    --font-heading: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+    --gutter: 16px;
+}
+
+@media screen and (min-width: 651px) {
+    :root {
+        --gutter: 32px;
+    }
+}
 
 html {
     box-sizing: border-box;
@@ -30,92 +65,120 @@ html {
 }
 
 body {
-    /*background: #f6f6f6;*/  
-    background: #f7f3ef;
+    background: var(--page-bg);
     margin: 0;
-    font-family: 'Open Sans', sans-serif;
-    font-size: 1.5rem;
-    line-height: 1.4;
+    font-family: var(--font-body);
+    font-size: 1.6rem;
+    line-height: 1.6;
+    color: var(--text);
+    /* room so the fixed "Ask about Dan" button never covers the footer */
+    padding-bottom: 72px;
 }
 
 h1, h2, h3 {
-    font-family: "Caveat", cursive;
-    font-weight: 400;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--ink);
     margin: 0;
 }
 
 h1 {
-    font-size: 5rem;
-    line-height: 0.85;
+    font-size: 4rem;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
 }
 
 h2 {
     font-size: 2.6rem;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
 }
 
 h3 {
-    font-size: 2.4rem;
+    font-size: 1.8rem;
+    line-height: 1.3;
 }
 
 @media screen and (min-width: 601px) {
     h1 {
-        font-size: 7rem;
+        font-size: 4.8rem;
     }
 
     h2 {
-        font-size: 3.6rem;
+        font-size: 3.2rem;
+    }
+}
+
+@media screen and (min-width: 860px) {
+    h1 {
+        font-size: 5.8rem;
+    }
+
+    h2 {
+        font-size: 3.8rem;
     }
 }
 
 /* links */
 a {
-    color: #3c8453;
+    color: var(--blue);
+    text-decoration: none;
+    font-weight: 500;
 }
 
 a:hover {
-    color: #bcaa96;
-    text-decoration: none;
+    color: var(--blue-hover);
+    text-decoration: underline;
 }
 
-footer a {
-    color: #bcaa96;
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
 }
 
-footer a:hover {
-    color: #3c8453;
-}
-
+/* NAV
+--------------------------------------------*/
 nav[role="navigation"] {
     position: sticky;
     top: 0;
     z-index: 100;
-    background-color: #f7f3ef;
-    padding-top: 5px;
-    padding-left: 5px;
-    padding-right: 5px;
-    padding-bottom: 5px;
-    border-bottom: 2px solid #3c8453;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    background-color: rgb(246 248 251 / 0.92);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    padding: 12px var(--gutter);
+    border-bottom: 1px solid var(--border);
+}
+
+@media screen and (min-width: 651px) {
+    nav[role="navigation"] {
+        /* line the links up with the 1200px content column */
+        padding: 16px max(var(--gutter), calc((100% - 1136px) / 2));
+        gap: 28px;
+    }
 }
 
 .navbar {
-
-    /*background-color: white;*/
-    background-color: #f7f3ef;
     list-style-type: none;
     margin: 0;
     padding: 0;
-    text-align: right;
-    flex-grow: 1;
-    padding-top: 10px;
-    padding-right: 70px;
-    padding-bottom: 10px;
-    padding-left: 10px;
-    word-spacing: 10px;
+    font-size: 1.5rem;
+    font-weight: 500;
 }
 
-.navbar > li {
-    display: inline-block;
+.navbar a {
+    color: var(--text);
+}
+
+.navbar a:hover {
+    color: var(--blue);
+    text-decoration: none;
 }
 
 /* Mobile nav toggle
@@ -128,66 +191,91 @@ nav[role="navigation"] {
     display: none;
 }
 
-@media screen and (max-width: 650px) {
-    .nav-toggle:not([hidden]) {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        margin-left: auto;
-        background: none;
-        border: 1px solid #3c8453;
-        border-radius: 4px;
-        padding: 8px 12px;
-        cursor: pointer;
-        font: inherit;
-        font-size: 1.3rem;
-        color: #222222;
-    }
+.nav-toggle:not([hidden]) {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+    min-height: 44px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    padding: 0 18px;
+    cursor: pointer;
+    font: inherit;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--ink);
+}
 
-    .nav-toggle-bars {
-        display: flex;
-        flex-direction: column;
-        gap: 4px;
-    }
+.nav-toggle-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
 
-    .nav-toggle-bar {
-        width: 20px;
-        height: 2px;
-        background: #222222;
-        display: block;
-    }
+.nav-toggle-bar {
+    width: 18px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--ink);
+    display: block;
+}
 
-    .navbar {
-        display: block;
-        text-align: left;
-        border: none;
-        padding: 10px;
-        margin-top: 10px;
-        word-spacing: normal;
-        flex-basis: 100%;
-    }
+.navbar {
+    flex-basis: 100%;
+    background: var(--card-bg);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    padding: 4px 20px;
+}
 
-    .navbar[hidden] {
-        display: none;
-    }
+.navbar[hidden] {
+    display: none;
+}
 
-    .navbar > li {
-        display: block;
-        padding: 8px 0;
-        border-bottom: 1px solid #d3d4d6;
-    }
+.navbar > li {
+    border-bottom: 1px solid var(--border);
+}
 
-    .navbar > li:last-child {
-        border-bottom: none;
-    }
+.navbar > li:last-child {
+    border-bottom: none;
+}
+
+.navbar > li > a {
+    display: block;
+    padding: 12px 0;
 }
 
 @media screen and (min-width: 651px) {
+    .nav-toggle,
+    .nav-toggle:not([hidden]) {
+        display: none;
+    }
+
+    .navbar,
     .navbar[hidden] {
-        display: block;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 28px;
+        flex-basis: auto;
+        background: none;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 0;
+    }
+
+    .navbar > li {
+        border-bottom: none;
+    }
+
+    .navbar > li > a {
+        padding: 6px 0;
     }
 }
 
+/* BUTTONS
+--------------------------------------------*/
 .giphy-button {
     background: #3c8453;
     color: #f6f6f6;
@@ -219,26 +307,135 @@ nav[role="navigation"] {
     text-decoration: none;
 } */
 
-.content-wrapper {
-    margin: 0 auto;
-    padding: 10px;
-    max-width: 900px;
+/* Primary pill button (e.g. the resume page's "Download Resume PDF") */
+.giphy-button.download-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 20px;
+    border-radius: 999px;
+    background: var(--blue);
+    color: #FFFFFF;
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+    line-height: 1.2;
 }
 
+.giphy-button.download-link:hover {
+    background: var(--blue-hover);
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+/* On the resume page the download button sits at the far right of the
+   nav (after the links) once there's room, as in the design reference. */
 @media screen and (min-width: 651px) {
-    .content-wrapper {
-        padding: 30px;
+    .nav-has-download .download-link {
+        order: 2;
     }
 }
 
+/* LAYOUT
+--------------------------------------------*/
+.content-wrapper {
+    margin: 0 auto;
+    padding: 0 var(--gutter);
+    max-width: 1200px;
+}
 
+/* Page intro (Resume / Skills / Projects): banner image becomes a
+   rounded card, then a hero-style title block. */
+header > .content-wrapper {
+    padding-top: 40px;
+    padding-bottom: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
 
-/* HOME 
+header h2 {
+    font-family: var(--font-body);
+    font-size: 1.7rem;
+    font-weight: 500;
+    line-height: 1.6;
+    letter-spacing: 0;
+    color: var(--muted);
+    max-width: 760px;
+}
+
+header p {
+    margin: 0;
+    color: var(--muted);
+}
+
+@media screen and (min-width: 601px) {
+    header > .content-wrapper {
+        padding-top: 64px;
+        padding-bottom: 64px;
+        gap: 20px;
+    }
+
+    header h2 {
+        font-size: 1.9rem;
+    }
+}
+
+.resume header::before,
+.projects header::before,
+.skills header::before {
+    content: "";
+    display: block;
+    height: 180px;
+    margin: 16px var(--gutter) 0;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+@media screen and (min-width: 601px) {
+    .resume header::before,
+    .projects header::before,
+    .skills header::before {
+        height: 320px;
+        margin-top: 24px;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .resume header::before,
+    .projects header::before,
+    .skills header::before {
+        max-width: 1136px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+main {
+    padding-bottom: 40px;
+}
+
+/* .content-wrapper's padding shorthand would otherwise zero this out */
+main.content-wrapper {
+    padding-bottom: 64px;
+}
+
+@media screen and (min-width: 651px) {
+    main.content-wrapper {
+        padding-bottom: 96px;
+    }
+}
+
+/* HOME
 --------------------------------------------*/
 .home {
-    /*background: url(../images/bg-home-office-studio.jpg) no-repeat;*/
-    background: url(../images/lj-office-desk-crop-800.jpg) no-repeat;
+    background: var(--page-bg) url(../images/lj-office-desk-crop-800.jpg) no-repeat;
     background-size: cover;
+    background-attachment: fixed;
     min-height: 100%;
     display: flex;
     flex-direction: column;
@@ -250,43 +447,204 @@ nav[role="navigation"] {
     }
 }
 
-.home .content-wrapper {
+.home > .content-wrapper {
     flex: 1 0 auto;
+    width: 100%;
+    padding-top: 24px;
+    padding-bottom: 40px;
 }
 
+@media screen and (min-width: 651px) {
+    .home > .content-wrapper {
+        padding-top: 48px;
+        padding-bottom: 64px;
+    }
+}
+
+/* The single white card that holds the home hero + about text */
 .content-bg {
-    /*background: rgb(255 255 255 / 0.85);*/
-    background: rgb(247 243 239 / 0.85);
-    padding: 20px;
+    background: var(--card-bg);
+    border-radius: 24px;
+    box-shadow: var(--shadow-lg);
+    padding: 32px 20px;
 }
 
 @media screen and (min-width: 651px) {
     .content-bg {
-        padding: 30px;
+        padding: 56px 48px;
+    }
+}
+
+/* wrappers nested inside the card don't need their own gutter */
+.content-bg .content-wrapper {
+    max-width: none;
+    padding: 0;
+}
+
+.content-bg header > .content-wrapper {
+    padding: 0 0 32px;
+}
+
+@media screen and (min-width: 800px) {
+    /* hero: name + tagline on the left, photo on the right */
+    .content-bg header > .content-wrapper {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        /* outer 1fr rows centre the name + tagline against the photo */
+        grid-template-rows: 1fr auto auto 1fr;
+        column-gap: 64px;
+        row-gap: 24px;
+        padding-bottom: 48px;
+    }
+
+    .content-bg header h1 {
+        grid-row: 2;
+    }
+
+    .content-bg header h2 {
+        grid-row: 3;
+    }
+
+    .content-bg .profile-pic {
+        grid-column: 2;
+        grid-row: 1 / -1;
+        padding-top: 0;
     }
 }
 
 .profile-pic {
     display: flex;
-    padding-top: 20px;
+    padding-top: 8px;
     justify-content: center;
+}
+
+.profile-pic img {
+    display: block;
+    width: 240px;
+    height: auto;
+    /* the photo has its own frame, so no extra border here */
+    border-radius: 12px;
+    box-shadow: var(--shadow-lg);
+}
+
+@media screen and (min-width: 800px) {
+    .profile-pic img {
+        width: 280px;
+    }
+}
+
+.content-bg main {
+    border-top: 1px solid var(--border);
+    padding-top: 32px;
+    padding-bottom: 0;
+}
+
+@media screen and (min-width: 651px) {
+    .content-bg main {
+        padding-top: 48px;
+    }
+}
+
+.content-bg main p {
+    max-width: 72ch;
+    font-size: 1.6rem;
+    line-height: 1.7;
+    margin: 0 0 1.2em;
+}
+
+.content-bg main p:last-child {
+    margin-bottom: 0;
+}
+
+@media screen and (min-width: 651px) {
+    .content-bg main p {
+        font-size: 1.7rem;
+    }
+}
+
+/* SECTIONS (Resume / Skills / Projects)
+--------------------------------------------*/
+.resume-section {
+    margin-bottom: 64px;
+}
+
+@media screen and (min-width: 651px) {
+    .resume-section {
+        margin-bottom: 96px;
+    }
+}
+
+.resume-section:last-child {
+    margin-bottom: 0;
+}
+
+.resume-section > h2 {
+    margin-bottom: 24px;
+}
+
+@media screen and (min-width: 651px) {
+    .resume-section > h2 {
+        margin-bottom: 40px;
+    }
+}
+
+.resume-section > p {
+    max-width: 75ch;
+    font-size: 1.7rem;
+    line-height: 1.65;
+    margin: 0 0 1em;
+}
+
+/* Lists of short items (core capabilities, platform lists) render as
+   pill "chips" like the reference's Skills & tools row. */
+.resume-section > ul,
+.education-item > ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.resume-section > ul > li,
+.education-item > ul > li {
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 1.4rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--text);
+}
+
+.resume-section > ul > li {
+    background: var(--card-bg);
+    box-shadow: var(--shadow);
+}
+
+/* inside a white card the chips switch to a tinted outline instead of
+   stacking a second shadow */
+.education-item > ul > li {
+    background: var(--page-bg);
+    border: 1px solid var(--border);
+}
+
+.resume-section > ul > li,
+.education-item > ul > li {
+    font-size: 1.3rem;
+}
+
+@media screen and (min-width: 651px) {
+    .resume-section > ul > li,
+    .education-item > ul > li {
+        font-size: 1.4rem;
+    }
 }
 
 /* RESUME
 --------------------------------------------*/
 .resume header::before {
-    /* background: url(../images/bg-home-office-studio.jpg) center; */
-    background: url(../images/smdp-rock-1-800.jpg) center;
-    background-size: cover;
-    content: "";
-    display: block;
-    height: 200px;
-}
-
-@media screen and (min-width: 601px) {
-    .resume header::before {
-        height: 375px;
-    }
+    background-image: url(../images/smdp-rock-1-800.jpg);
 }
 
 @media screen and (min-width: 800px) {
@@ -295,45 +653,114 @@ nav[role="navigation"] {
     }
 }
 
-.resume-section {
-    margin-bottom: 50px;
-}
-.resume-section h2 {
-    border-bottom: 2px dashed #d3d4d6;
-}
-
 .nav-has-download {
-    display: flex;
-    align-items: center;
     justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 10px 20px;
 }
 
-.download-link {
-    font-size: 1.5rem;
+@media screen and (min-width: 651px) {
+    .nav-has-download {
+        justify-content: flex-end;
+    }
 }
 
 /* Profile
 --------------------------------------------*/
 
 
-/* Projects 
+/* Projects
 --------------------------------------------*/
 .projects header::before {
-    background: url(../images/tech-banner-1.jpg) center;
-    background-size: cover;
-    content: "";
-    display: block;
-    height: 200px;
+    background-image: url(../images/tech-banner-1.jpg);
 }
 
-@media screen and (min-width: 601px) {
-    .projects header::before {
-        height: 375px;
+/* Projects become a grid of case-study cards: location/year as tag
+   pills, then the title, then the labelled paragraphs. */
+.projects .resume-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
+    gap: 16px;
+}
+
+@media screen and (min-width: 651px) {
+    .projects .resume-section {
+        gap: 24px;
     }
 }
 
+.projects .resume-section > h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+}
+
+@media screen and (min-width: 651px) {
+    .projects .resume-section > h2 {
+        margin-bottom: 16px;
+    }
+}
+
+.projects .work-item,
+.projects .work-item:last-child {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px;
+    border: none;
+    border-radius: 20px;
+    background: var(--card-bg);
+    box-shadow: var(--shadow);
+}
+
+@media screen and (min-width: 651px) {
+    .projects .work-item,
+    .projects .work-item:last-child {
+        padding: 30px;
+    }
+}
+
+.projects .work-details {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.projects .work-details h3 {
+    order: 1;
+    flex-basis: 100%;
+    font-size: 2rem;
+    margin-top: 6px;
+}
+
+.projects .work-details p,
+.projects .work-details p:first-of-type {
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: var(--blue-tint);
+    color: var(--blue);
+    font-size: 1.3rem;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.projects .work-summary p {
+    margin: 0 0 10px;
+    font-size: 1.5rem;
+    line-height: 1.55;
+    color: var(--text);
+}
+
+.projects .work-summary p:last-child {
+    margin-bottom: 0;
+}
+
+.projects .work-summary strong {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+/* Legacy project layouts (not used by the live pages) */
 .project-item {
     margin: 30px 0;
 }
@@ -343,106 +770,141 @@ nav[role="navigation"] {
 }
 
 .project-item img {
-    width: 300px;
+    width: 100%;
+    margin-bottom: 10px;
 }
 
-.project-item-more img {
-    width: 400px;
-    min-height: 300px;
-}
-
+.project-item-more img,
 .project-item-more article {
-    width: 400px;
+    width: 100%;
+    margin-bottom: 10px;
 }
 
-@media screen and (min-width:860px) {
-    .project-item {
-        display: flow-root;
-    }
-
+@media screen and (min-width: 501px) {
     .project-item img {
-        float: left;
-        margin-right: 20px;
+        width: 300px;
+        margin-bottom: 0;
+    }
+
+    .project-item-more img {
+        width: 400px;
+        min-height: 300px;
+        margin-bottom: 0;
+    }
+
+    .project-item-more article {
+        width: 400px;
+        margin-bottom: 0;
     }
 }
 
-@media screen and (min-width:860px) {
+@media screen and (min-width: 650px) and (max-width: 859px) {
+    .project-wrapper {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 20px;
+    }
+
+    .project-item img,
+    .project-item-more img,
+    .project-item-more article {
+        width: 100%;
+    }
+}
+
+@media screen and (min-width: 860px) {
+    .project-item,
     .project-item-more {
         display: flow-root;
     }
 
-    .project-item-more img {
-        float: left;
-        margin-right: 20px;
-    }
-
+    .project-item img,
+    .project-item-more img,
     .project-item-more article {
         float: left;
         margin-right: 20px;
     }
 }
 
-@media screen and (min-width:650px) and (max-width:859px) {
-    .project-wrapper {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        column-gap: 20px;
-    }
-
-    .project-item img {
-        width: 100%;
-    }
-}
-
-@media screen and (min-width:650px) and (max-width:859px) {
-    .project-wrapper {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        column-gap: 20px;
-    }
-
-    .project-item-more img {
-        width: 100%;
-    }
-
-    .project-item-more article {
-        width: 100%;
-    }
-}
-
-@media screen and (max-width:500px) {
-    .project-item img {
-        width: 100%;
-        margin-bottom: 10px;
-    }
-}
-
-@media screen and (max-width:500px) {
-    .project-item-more img {
-        width: 100%;
-        margin-bottom: 10px;
-    }
-    .project-item-more article {
-        width: 100%;
-        margin-bottom: 10px;
-    }
-}
-
-/* Work Experience 
+/* Work Experience
+   Bordered rows like the reference's Experience list: role, company
+   (blue) and dates on the left, the detail on the right.
 --------------------------------------------*/
 .work-item {
-     margin: 30px 0;
+    margin: 0 0 16px;
+    padding: 24px 20px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+.work-item:last-child {
+    margin-bottom: 0;
+}
+
+@media screen and (min-width: 651px) {
+    .work-item {
+        padding: 28px;
+    }
+}
+
+.work-details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 12px;
 }
 
 .work-details p {
     margin: 0;
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: var(--muted);
+}
+
+.work-details p:first-of-type {
+    font-size: 1.5rem;
+    color: var(--blue);
+}
+
+.work-details h3 {
+    margin-bottom: 2px;
+}
+
+/* the markup wraps each <ul> in a <p>, which the browser splits into
+   empty paragraphs around the list */
+.work-summary p:empty {
+    display: none;
+}
+
+.work-summary ul {
+    margin: 0;
+    padding-left: 1.8rem;
+}
+
+.work-summary li {
+    font-size: 1.5rem;
+    line-height: 1.6;
+    color: var(--muted);
+    margin-bottom: 8px;
+}
+
+.work-summary li:last-child {
+    margin-bottom: 0;
+}
+
+.work-summary li::marker {
+    color: var(--blue);
 }
 
 @media screen and (min-width:860px) {
     .work-item {
         display: grid;
-        grid-template-columns: 300px 1fr;
-        column-gap: 20px;
+        grid-template-columns: 280px 1fr;
+        column-gap: 32px;
+    }
+
+    .work-details {
+        margin-bottom: 0;
     }
 
     .work-summary p:first-child {
@@ -450,70 +912,154 @@ nav[role="navigation"] {
     }
 }
 
-/* Education 
+/* Education, languages and platform groups → white cards
 --------------------------------------------*/
 .education-item {
-    margin: 30px 0;
+    margin: 0 0 16px;
+    padding: 24px 20px;
+    border-radius: 20px;
+    background: var(--card-bg);
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+@media screen and (min-width: 651px) {
+    .education-item {
+        padding: 28px 30px;
+    }
+}
+
+.education-item h3 {
+    margin-bottom: 4px;
+}
+
+.education-item > ul {
+    margin-top: 10px;
 }
 
 .education-item p {
     margin: 0;
+    font-size: 1.5rem;
+    color: var(--muted);
+}
+
+.education-item p:first-of-type {
+    color: var(--blue);
+    font-weight: 500;
+}
+
+/* Sections made of cards lay them out in a responsive grid (browsers
+   without :has() simply keep the stacked cards above). */
+.resume-section:has(> .education-item) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    gap: 16px;
+}
+
+@media screen and (min-width: 651px) {
+    .resume-section:has(> .education-item) {
+        gap: 24px;
+    }
+}
+
+.resume-section:has(> .education-item) > h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 8px;
+}
+
+@media screen and (min-width: 651px) {
+    .resume-section:has(> .education-item) > h2 {
+        margin-bottom: 16px;
+    }
+}
+
+.resume-section:has(> .education-item) > .education-item {
+    margin: 0;
 }
 
 .languages-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 16px;
+}
+
+@media screen and (min-width: 651px) {
+    .languages-row {
+        gap: 24px;
+    }
 }
 
 .languages-row .education-item {
-    margin: 30px 0 0;
+    margin: 0;
 }
 
 /* FOOTER
+   A white contact card at the bottom of every page.
 --------------------------------------------*/
 footer {
-    /*background-color: white;*/
-    background-color: #f7f3ef;
-    /* background: #222; */
-    /* color: #d3d4d6; */
-    color: #222222;
-    text-align: center;
-    padding: 10px;
-    border-top: 2px solid #3c8453;
-    box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.06);
-    /* display: inline-block; */
-    /* vertical-align: middle; */
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 24px;
+    margin: 0 var(--gutter) 16px;
+    padding: 24px 20px;
+    background-color: var(--card-bg);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+    color: var(--muted);
+    font-size: 1.4rem;
 }
 
-main {
-    padding-bottom: 40px;
+@media screen and (min-width: 651px) {
+    footer {
+        padding: 28px 40px;
+        margin-bottom: 32px;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    footer {
+        width: 1136px;
+        margin-left: auto;
+        margin-right: auto;
+    }
 }
 
 footer p {
     margin: 0;
 }
 
+footer a {
+    color: var(--blue);
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: var(--blue-hover);
+}
+
 .socials {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
     padding: 0;
-    margin-right: 20px;
+    background: var(--card-bg);
+}
+
+.socials:hover {
+    border-color: var(--blue);
 }
 
 .socials img {
-    width: 35px;
-}
-
-.socials img:hover {
-    opacity: 0.5;
-}
-
-@media screen and (min-width: 860px) {
-    footer {
-        display: flex;
-        justify-content: space-between;
-        text-align: left;
-        padding: 5px 20px;
-    }
+    display: block;
+    width: 22px;
 }
 
 /* Event container with button */
@@ -529,22 +1075,16 @@ footer p {
 /* SKILLS Page
 --------------------------------------------*/
 .skills header::before {
-    background: url(../images/tech-banner-4.jpg) center;
-    background-size: cover;
-    content: "";
-    display: block;
-    height: 200px;
+    background-image: url(../images/tech-banner-4.jpg);
 }
 
-@media screen and (min-width: 601px) {
-    .skills header::before {
-        height: 375px;
-    }
-}
-
+/* Mobile-first: each table row is a stacked card with CSS-generated
+   field labels (column order is identical across all four skills
+   tables, so a positional nth-child label is safe without touching the
+   markup). From 860px up the native table layout is restored, inside a
+   single rounded white card. */
 .skills-table-wrapper {
     overflow-x: auto;
-    margin-bottom: 40px;
 }
 
 .skills-table {
@@ -553,130 +1093,188 @@ footer p {
     font-size: 1.4rem;
 }
 
-.skills-table th,
+.skills-table thead {
+    display: none;
+}
+
+.skills-table,
+.skills-table tbody,
+.skills-table tr,
+.skills-table td {
+    display: block;
+    width: 100%;
+}
+
+.skills-table tr {
+    margin-bottom: 16px;
+    padding: 20px;
+    background: var(--card-bg);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+}
+
+.skills-table tr:last-child {
+    margin-bottom: 0;
+}
+
 .skills-table td {
     text-align: left;
-    padding: 10px 12px;
-    border-bottom: 1px solid #d3d4d6;
+    padding: 8px 0;
     vertical-align: top;
+    line-height: 1.55;
 }
 
-.skills-table th {
-    background: #3c8453;
-    color: #f6f6f6;
+.skills-table td:not(:last-child) {
+    border-bottom: 1px solid var(--border);
+}
+
+.skills-table td:first-child {
+    font-family: var(--font-heading);
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.skills-table td:nth-child(3) {
+    color: var(--muted);
+}
+
+.skills-table td::before {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 1.1rem;
     font-weight: 600;
-    white-space: nowrap;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: 2px;
 }
 
-.skills-table tbody tr:nth-child(even) {
-    background: rgb(211 212 214 / 0.25);
+.skills-table td:nth-child(1)::before {
+    content: "Skill / Tool";
 }
 
-.skills-table td:first-child,
-.skills-table th:first-child {
-    white-space: nowrap;
+.skills-table td:nth-child(2)::before {
+    content: "Experience";
 }
 
-.skills-table td:nth-child(2),
-.skills-table th:nth-child(2) {
-    white-space: nowrap;
+.skills-table td:nth-child(3)::before {
+    content: "Main Activities / Evidence";
 }
 
-/* Below ~650px the dense 4-column table is hard to read, so each row
-   restacks into a card with CSS-generated field labels. Column order
-   is identical across all four skills tables, so a positional label
-   (nth-child) is safe without touching the markup. Native table
-   semantics are kept intact above the breakpoint. */
-@media screen and (max-width: 650px) {
-    .skills-table thead {
-        display: none;
+.skills-table td:nth-child(4)::before {
+    content: "Proficiency";
+}
+
+@media screen and (min-width: 860px) {
+    .skills-table-wrapper {
+        background: var(--card-bg);
+        border-radius: 20px;
+        box-shadow: var(--shadow);
     }
 
-    .skills-table,
-    .skills-table tbody,
-    .skills-table tr,
-    .skills-table td {
-        display: block;
-        width: 100%;
+    .skills-table {
+        display: table;
+    }
+
+    .skills-table thead {
+        display: table-header-group;
+    }
+
+    .skills-table tbody {
+        display: table-row-group;
     }
 
     .skills-table tr {
-        margin-bottom: 16px;
-        padding: 12px;
-        border: 1px solid #d3d4d6;
-        border-radius: 6px;
+        display: table-row;
+        margin: 0;
+        padding: 0;
+        background: none;
+        border-radius: 0;
+        box-shadow: none;
     }
 
-    .skills-table tr:last-child {
-        margin-bottom: 0;
-    }
-
+    .skills-table th,
     .skills-table td {
-        padding: 6px 0;
-        border-bottom: none;
-        white-space: normal;
+        display: table-cell;
+        width: auto;
+        text-align: left;
+        padding: 16px 20px;
+        border-bottom: 1px solid var(--border);
+        vertical-align: top;
     }
 
-    .skills-table td:not(:last-child) {
-        border-bottom: 1px dashed #d3d4d6;
+    .skills-table tbody tr:last-child td {
+        border-bottom: none;
     }
 
     .skills-table td::before {
-        display: block;
-        font-size: 1.1rem;
+        content: none;
+    }
+
+    .skills-table td:nth-child(1)::before,
+    .skills-table td:nth-child(2)::before,
+    .skills-table td:nth-child(3)::before,
+    .skills-table td:nth-child(4)::before {
+        content: none;
+    }
+
+    .skills-table td:first-child {
+        font-size: 1.5rem;
+    }
+
+    .skills-table th {
+        background: var(--page-bg);
+        color: var(--muted);
+        font-size: 1.2rem;
         font-weight: 600;
         text-transform: uppercase;
-        letter-spacing: 0.04em;
-        color: #3c8453;
-        margin-bottom: 2px;
+        letter-spacing: 0.06em;
+        white-space: nowrap;
     }
 
-    .skills-table td:nth-child(1)::before {
-        content: "Skill / Tool";
+    .skills-table td:first-child,
+    .skills-table th:first-child,
+    .skills-table td:nth-child(2),
+    .skills-table th:nth-child(2) {
+        white-space: nowrap;
     }
 
-    .skills-table td:nth-child(2)::before {
-        content: "Experience";
-    }
-
-    .skills-table td:nth-child(3)::before {
-        content: "Main Activities / Evidence";
-    }
-
-    .skills-table td:nth-child(4)::before {
-        content: "Proficiency";
+    .skills-table tbody tr:hover {
+        background: var(--page-bg);
     }
 }
 
 .proficiency {
     display: inline-block;
-    padding: 3px 10px;
-    border-radius: 12px;
+    padding: 4px 12px;
+    border-radius: 999px;
     font-size: 1.2rem;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
+    font-weight: 600;
+    line-height: 1.4;
     white-space: nowrap;
 }
 
 .proficiency-expert {
-    background: #3c8453;
-    color: #f6f6f6;
+    background: var(--blue);
+    color: #FFFFFF;
 }
 
 .proficiency-advanced {
-    background: #bcaa96;
-    color: #222222;
+    background: var(--blue-tint);
+    color: var(--blue);
 }
 
 .proficiency-intermediate {
-    background: #d3d4d6;
-    color: #222222;
+    background: var(--page-bg);
+    color: var(--text);
+    border: 1px solid var(--border);
 }
 
 .proficiency-beginner {
-    background: #f6f6f6;
-    color: #222222;
-    border: 1px solid #d3d4d6;
+    background: var(--card-bg);
+    color: var(--muted);
+    border: 1px solid var(--border-strong);
 }
 
 .container {
@@ -804,33 +1402,35 @@ footer p {
 }
 
 .chat-toggle {
-    background: #3c8453;
-    color: #f6f6f6;
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    background: var(--blue);
+    color: #FFFFFF;
     border: none;
     border-radius: 999px;
-    padding: 1.2rem 1.8rem;
-    font-family: 'Open Sans', sans-serif;
-    font-size: 1.4rem;
+    padding: 0 2.2rem;
+    font-family: var(--font-body);
+    font-size: 1.5rem;
     font-weight: 600;
     cursor: pointer;
-    box-shadow: 0 0.2rem 0.8rem rgba(0, 0, 0, 0.25);
+    box-shadow: var(--shadow-lg);
 }
 
 .chat-toggle:hover {
-    background: #bcaa96;
-    color: #222222;
+    background: var(--blue-hover);
 }
 
 .chat-panel {
     position: fixed;
     right: 1.6rem;
     left: 1.6rem;
-    bottom: 7.2rem;
+    bottom: 8rem;
     max-height: 70vh;
-    background: #f6f6f6;
-    border: 0.1rem solid #bcaa96;
-    border-radius: 1.2rem;
-    box-shadow: 0 0.4rem 1.6rem rgba(0, 0, 0, 0.3);
+    background: var(--card-bg);
+    border: 0.1rem solid var(--border);
+    border-radius: 2rem;
+    box-shadow: var(--shadow-lg);
     display: flex;
     flex-direction: column;
     overflow: hidden;
@@ -841,9 +1441,10 @@ footer p {
 }
 
 .chat-panel-header {
-    background: #3c8453;
-    color: #f6f6f6;
-    padding: 1.2rem 1.6rem;
+    background: var(--card-bg);
+    color: var(--ink);
+    padding: 1.6rem 2rem;
+    border-bottom: 0.1rem solid var(--border);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -851,95 +1452,117 @@ footer p {
 }
 
 .chat-panel-header h2 {
-    font-family: "Caveat", cursive;
-    font-size: 2.4rem;
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0;
     margin: 0;
-    color: #f6f6f6;
+    color: var(--ink);
 }
 
 .chat-close {
     background: none;
     border: none;
-    color: #f6f6f6;
-    font-size: 2.2rem;
+    color: var(--muted);
+    font-size: 2.4rem;
     line-height: 1;
     cursor: pointer;
-    padding: 0 0.4rem;
+    padding: 0.4rem 0.8rem;
+    border-radius: 999px;
 }
 
 .chat-close:hover {
-    color: #bcaa96;
+    color: var(--ink);
+    background: var(--page-bg);
 }
 
 .chat-messages {
     flex: 1;
     overflow-y: auto;
-    padding: 1.2rem 1.6rem;
+    padding: 1.6rem 2rem;
     display: flex;
     flex-direction: column;
     gap: 1rem;
+    background: var(--page-bg);
 }
 
 .chat-message {
     max-width: 85%;
-    padding: 0.8rem 1.2rem;
-    border-radius: 1rem;
+    padding: 1rem 1.4rem;
+    border-radius: 1.6rem;
     font-size: 1.4rem;
-    line-height: 1.4;
+    line-height: 1.5;
     white-space: pre-wrap;
 }
 
 .chat-message-user {
     align-self: flex-end;
-    background: #bcaa96;
-    color: #222222;
-    border-bottom-right-radius: 0.2rem;
+    background: var(--blue);
+    color: #FFFFFF;
+    border-bottom-right-radius: 0.4rem;
+}
+
+.chat-message-user a {
+    color: #FFFFFF;
+    text-decoration: underline;
 }
 
 .chat-message-assistant {
     align-self: flex-start;
-    background: #d3d4d6;
-    color: #222222;
-    border-bottom-left-radius: 0.2rem;
+    background: var(--card-bg);
+    color: var(--ink);
+    border: 0.1rem solid var(--border);
+    border-bottom-left-radius: 0.4rem;
 }
 
 .chat-message-pending {
     font-style: italic;
-    color: #555555;
+    color: var(--muted);
 }
 
 .chat-form {
     display: flex;
     gap: 0.8rem;
     padding: 1.2rem 1.6rem;
-    border-top: 0.1rem solid #d3d4d6;
+    border-top: 0.1rem solid var(--border);
     flex-shrink: 0;
 }
 
 .chat-input {
     flex: 1;
     min-width: 0;
-    padding: 0.8rem 1rem;
-    border: 0.1rem solid #d3d4d6;
-    border-radius: 0.6rem;
-    font-family: 'Open Sans', sans-serif;
-    font-size: 1.4rem;
+    min-height: 44px;
+    padding: 0 1.6rem;
+    border: 0.1rem solid var(--border-strong);
+    border-radius: 999px;
+    font-family: var(--font-body);
+    /* 16px keeps iOS Safari from zooming in on focus */
+    font-size: 1.6rem;
+    color: var(--ink);
+    background: var(--card-bg);
+}
+
+.chat-input:focus {
+    outline: none;
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-tint);
 }
 
 .chat-send {
-    background: #3c8453;
-    color: #f6f6f6;
+    min-height: 44px;
+    background: var(--blue);
+    color: #FFFFFF;
     border: none;
-    border-radius: 0.6rem;
-    padding: 0.8rem 1.4rem;
-    font-family: 'Open Sans', sans-serif;
+    border-radius: 999px;
+    padding: 0 1.8rem;
+    font-family: var(--font-body);
     font-size: 1.4rem;
+    font-weight: 600;
     cursor: pointer;
 }
 
 .chat-send:hover {
-    background: #bcaa96;
-    color: #222222;
+    background: var(--blue-hover);
 }
 
 .chat-send:disabled {
@@ -949,26 +1572,28 @@ footer p {
 
 .chat-footer {
     padding: 0.4rem 1.6rem 1.2rem;
-    border-top: 0.1rem solid #d3d4d6;
+    border-top: 0.1rem solid var(--border);
     flex-shrink: 0;
 }
 
 .chat-download {
     background: none;
     border: none;
-    color: #3c8453;
+    color: var(--blue);
+    font-family: var(--font-body);
     font-size: 1.3rem;
-    text-decoration: underline;
+    font-weight: 600;
     cursor: pointer;
     padding: 0.6rem 0 0;
 }
 
 .chat-download:hover {
-    color: #bcaa96;
+    color: var(--blue-hover);
+    text-decoration: underline;
 }
 
 .chat-download:disabled {
-    color: #999999;
+    color: #98A2B3;
     cursor: not-allowed;
     text-decoration: none;
 }
@@ -976,7 +1601,7 @@ footer p {
 .chat-disclosure {
     margin: 0.6rem 0 0;
     font-size: 1.1rem;
-    color: #666666;
+    color: var(--muted);
 }
 
 .chat-visually-hidden {
@@ -991,7 +1616,7 @@ footer p {
 @media screen and (min-width: 601px) {
     .chat-panel {
         left: auto;
-        width: 36rem;
+        width: 38rem;
     }
 }
 
@@ -999,10 +1624,11 @@ footer p {
 
 body.chat-page {
     margin: 0;
+    padding-bottom: 0;
     height: 100vh;
     height: 100dvh;
     overflow: hidden;
-    background: #f6f6f6;
+    background: var(--page-bg);
 }
 
 body.chat-page .chat-panel {
@@ -1027,7 +1653,8 @@ body.chat-page .chat-panel {
         width: 33.333vw;
         min-width: 400px;
         margin: 0 auto;
-        border-left: 0.1rem solid #bcaa96;
-        border-right: 0.1rem solid #bcaa96;
+        border-left: 0.1rem solid var(--border);
+        border-right: 0.1rem solid var(--border);
+        box-shadow: var(--shadow);
     }
 }

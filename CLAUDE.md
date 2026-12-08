@@ -34,10 +34,14 @@ even if a prior push was approved.
 
 ## CSS conventions
 
-- Color palette is documented at the top of `css/styles.css` — reuse those
-  hex values (`#3c8453` dark green, `#bcaa96` sandy beige, `#222222` dark
-  gray, `#d3d4d6` light gray, `#f6f6f6` off-white, `#f7f3ef` linen body bg)
-  rather than introducing new colors.
+- Design tokens (colors, fonts, shadows) are CSS custom properties on
+  `:root` at the top of `css/styles.css` — use the `var(--…)` names
+  (`--blue` `#2563EB` accent, `--ink`/`--text`/`--muted` text, `--page-bg`
+  `#F6F8FB`, `--border` `#E3E8F0`, etc.) rather than introducing new
+  colors. Headings use Plus Jakarta Sans, body uses Inter (Google Fonts
+  link in each page's `<head>`). Cards are rounded + `var(--shadow)`;
+  buttons and tags are pills (`border-radius: 999px`). The pre-refresh
+  green/beige palette is noted in the header comment for reference only.
 - **Write mobile-first.** Base/unqualified rules are the mobile styles;
   larger-screen behavior is layered on with `min-width` media queries.
   (The stylesheet used to mix this with older `max-width`-override rules;
