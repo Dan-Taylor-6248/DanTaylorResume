@@ -430,8 +430,8 @@ main.content-wrapper {
 /* HOME
 --------------------------------------------*/
 .home {
-    background: var(--page-bg) url(../images/lj-office-desk-crop-800.jpg) no-repeat;
-    background-size: cover;
+    /* centred so narrow phone screens show the monitors, not just the shelf */
+    background: var(--page-bg) url(../images/GPT_Generated_Dan_Desk_2-800.jpg) center / cover no-repeat;
     background-attachment: fixed;
     min-height: 100%;
     display: flex;
@@ -440,7 +440,7 @@ main.content-wrapper {
 
 @media screen and (min-width: 800px) {
     .home {
-        background-image: url(../images/lj-office-desk-crop-1600.jpg);
+        background-image: url(../images/GPT_Generated_Dan_Desk_2-1600.jpg);
     }
 }
 
