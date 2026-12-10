@@ -1645,7 +1645,14 @@ body.chat-page {
     height: 100vh;
     height: 100dvh;
     overflow: hidden;
-    background: var(--page-bg);
+    /* same desk photo as the home page, centred so phones show the monitors */
+    background: var(--page-bg) url(../images/GPT_Generated_Dan_Desk_2-800.jpg) center / cover no-repeat;
+}
+
+@media screen and (min-width: 800px) {
+    body.chat-page {
+        background-image: url(../images/GPT_Generated_Dan_Desk_2-1600.jpg);
+    }
 }
 
 /* The chat sits as a floating card with a buffer on every side, like the
