@@ -519,8 +519,7 @@ main.content-wrapper {
     display: block;
     width: 240px;
     height: auto;
-    /* the photo has its own frame, so no extra border here */
-    border-radius: 12px;
+    border-radius: 20px;
     box-shadow: var(--shadow-lg);
 }
 
