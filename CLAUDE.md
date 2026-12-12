@@ -16,9 +16,9 @@ even if a prior push was approved.
 
 - **Live pages** (linked from nav, share `css/styles.css`): `index.html`
   (home), `resume.html`, `skills.html`, `projects.html`.
-- **`*_back.html` files** (`index_back.html`, `resume_back.html`, etc.) are
-  intentional backup snapshots taken before larger edits — not dead code,
-  not duplicates to clean up. Leave them alone unless the user asks.
+- **No `*_back.html` backup pages anymore** — the old `index_back.html`,
+  `resume_back.html`, etc. snapshots were removed (Dec 2026) at Dan's
+  request; git history is the backup now. Don't recreate them unless asked.
 - **`landing-preview.html`** is a WIP redesign of the home page, styled
   entirely by its own `css/landing-preview.css` (scoped with an `lp-`
   class prefix so it can't leak into the other pages). Not linked from the
