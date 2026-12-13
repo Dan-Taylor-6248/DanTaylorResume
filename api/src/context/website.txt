@@ -483,10 +483,8 @@ Beginner
 ## Selected Projects & Implementations
 
 ### BNP Paribas ServiceNow / HR Tools Platform
-
-Global
-
-2024
+Location: Global
+Year: 2024
 
 Business Areas: HR Tools / Learning & Development / Technology
 
@@ -497,10 +495,8 @@ Role: Product Owner / ServiceNow SME-SPOC / Implementation & Reporting Lead
 Key Activities: Supports 25 Business Application Managers and 4 Tool Managers; advises on processes, end-user setup, reporting and procedural/data issues; coordinates change/configuration requests; gathers and translates requirements for ServiceNow/development teams; created KPI dashboards and presents monthly results to HR management; currently onboarding Learning & Development, with responsibility for testing, user training and rollout as implementation progresses.
 
 ### BNP Paribas Edgahr Global HR Data Operations & Data Quality
-
-Global
-
-2024
+Location: Global
+Year: 2024
 
 Business Areas: HR / Finance / Risk / Budgeting / Enterprise Reporting
 
@@ -511,10 +507,8 @@ Role: Senior Business Application Manager / Global RUN & Data Operations
 Key Activities: Monitors monthly global submissions and data quality; manages sequenced month-end dependencies, final correction cycle and global report distribution to dozens of downstream systems; created Access databases with 12 data-quality control reports used to identify and correct headcount/data issues and reduce recurrence as well as validating and formatting data for uploads; produces and presents campaign KPI reporting and traces cross-system data issues.
 
 ### Social Media Startup
-
-Startup
-
-2023
+Location: Startup
+Year: 2023
 
 Business Areas: Social Media
 
@@ -525,10 +519,8 @@ Role: Architecture / Design Validation, Project Planning, AI Assisted Developmen
 Key Activities: Contribute to early product concept development, feasibility assessment, and delivery planning for a pre-launch social media platform, including scope definition, feature prioritization, and alignment on high-level technical approach. Leverage Claude Code, modern AI development tools, and full-stack implementation tools to accelerate MVP delivery, prototyping, product validation, and technical execution. Use prototyping and development work to inform prioritization and product decisions, validate architectural direction, and support iterative feature delivery. Technology stack: Figma, React, Node.js, PostgreSQL, Claude, Claude Code, Visual Studio Code, Git, GitHub.
 
 ### Azure Data / Application Modernization
-
-Global
-
-2022
+Location: Global
+Year: 2022
 
 Business Areas: Enterprise Data / Reporting / Applications
 
@@ -539,10 +531,8 @@ Role: Product Owner / Architecture collaboration / Third-party delivery manageme
 Key Activities: Selected/onboarded a third-party development partner, managed access/tasks/timelines/budget, tested data and integration logic, supported daily Scrum and communicated progress; retired aging SQL Server and Business Objects infrastructure. Technology stack: Azure SQL MI, Synapse, Informatica Cloud and Power BI.
 
 ### Digital Agriculture Platform
-
-Global
-
-2021
+Location: Global
+Year: 2021
 
 Business Areas: Agriculture, Procurement, Manufacturing, Supply Chain
 
@@ -553,10 +543,8 @@ Role: Product Architect / Product Owner functions / Third-party team leadership
 Key Activities: Technical product ownership, backlog grooming with business stakeholders, third-party team access/timelines/budget, release coordination, training and feedback; implemented ~95% of existing backlog items; improved reporting/performance and enabled mobile-app images in Power BI; platform supported approximately CAD $1.5B in annual raw-material procurement. Technology stack: OutSystems, Azure APIs, Function Apps, SQL MI, Azure DevOps and Power BI.
 
 ### Microsoft Teams Rollout
-
-Canada & USA
-
-2020
+Location: Canada & USA
+Year: 2020
 
 Business Areas: All Departments
 
@@ -567,10 +555,8 @@ Role: Training / Adoption / Support
 Key Activities: Created materials and led weekly tips/tricks/Q&A sessions open to all North American employees. Performed special white-glove service for executives.
 
 ### Coupa
-
-Canada & USA → Global
-
-2019
+Location: Canada & USA → Global
+Year: 2019
 
 Business Areas: Procurement, Finance, Supplier Management
 
@@ -581,10 +567,8 @@ Role: Testing / Integration / Reporting / Support
 Key Activities: DEV, UAT, integration and production testing; organized/cleansed scripts from 12 SMEs and managed test cycles in HP ALM; monitored progress/defects; performed SAP ERP/GL integration testing; created temporary Excel/VBA audit reporting; post-go-live troubleshooting/support.
 
 ### Integrated Supply Chain Finance – Month-End Reporting Automation
-
-Canada
-
-2018
+Location: Canada
+Year: 2018
 
 Business Areas: Supply Chain, Finance, Business Intelligence
 
@@ -595,10 +579,8 @@ Role: Senior Business Analyst / Requirements & Testing Lead
 Key Activities: Chaired a one-week requirements/discovery workshop; documented requirements for 15 reports; coordinated with business and third-party development; troubleshot technical issues; performed 100% of unit testing before business handoff; implemented scheduled reporting to meet month-end timelines/processes.
 
 ### ServiceNow
-
-Canada & USA
-
-2018
+Location: Canada & USA
+Year: 2018
 
 Business Areas: IT / Service Management
 
@@ -609,10 +591,8 @@ Role: Testing / Workflow Requirements / Support
 Key Activities: Early ServiceNow experience across Canada and USA; testing and support and participated in sessions to define change management workflows and approvals.
 
 ### UKG / UltiPro Payroll
-
-Canada & USA
-
-2016
+Location: Canada & USA
+Year: 2016
 
 Business Areas: Payroll, HR, Finance
 
@@ -623,10 +603,8 @@ Role: Technical setup / Data conversion / SAP integration / Support
 Key Activities: Selected UKG SaaS; successfully implemented for approximately 10,000 North American employees; owned new employee-data and GL interfaces to SAP, defined requirements and coordinated with engineering team; migrated payroll and time-off balances from legacy systems; performed data extraction, cleansing and loading; worked with UKG through multiple trial migrations; provided ~4 years of Payroll/HR application support.
 
 ### SAP SuccessFactors
-
-Canada & USA
-
-2015
+Location: Canada & USA
+Year: 2015
 
 Business Areas: HR / HCM
 
@@ -637,10 +615,8 @@ Role: Requirements / Testing / Support
 Key Activities: End-to-end testing and validation of HR processes, functionality, integrations and data flows through deployment.
 
 ### SAP Customer & Pricing Master Data Migration
-
-Canada & USA → Global
-
-2012
+Location: Canada & USA → Global
+Year: 2012
 
 Business Areas: Enterprise / Customer Master Data / Finance / Sales
 
@@ -651,10 +627,8 @@ Role: Data conversion / validation / support
 Key Activities: Supported migration across approximately 150 countries, 7 regions and 40 legacy ERP landscapes. Executed data extraction/cleansing activities for North American region. Also supported business readiness tracking/reporting by creating excel templates and consolidation macros.
 
 ### BlueJay TMS
-
-Canada
-
-2011
+Location: Canada
+Year: 2011
 
 Business Areas: Logistics, Finance, Procurement
 
@@ -665,10 +639,8 @@ Role: Data conversion / Support
 Key Activities: Supported logistics/transportation data conversion and production use.
 
 ### Salesforce
-
-Canada
-
-2010
+Location: Canada
+Year: 2010
 
 Business Areas: Sales
 
@@ -679,10 +651,8 @@ Role: Testing / Training / Support
 Key Activities: Business testing, training and post-implementation support.
 
 ### SYSCO Category Management / Insights
-
-Canada
-
-2009
+Location: Canada
+Year: 2009
 
 Business Areas: Sales, Category Management, Business Intelligence
 
@@ -693,10 +663,8 @@ Role: Senior Business Analyst / Solution & Data Delivery
 Key Activities: Designed database/model and FTP-to-database integration, coordinated web-app development, testing and user training, and created MicroStrategy reporting. Business outcomes included French Fry trial award, full Potato and Pizza category awards, and Best Partner recognition.
 
 ### KPI Reporting
-
-Canada & USA
-
-2008
+Location: Canada & USA
+Year: 2008
 
 Business Areas: Customer Service
 
@@ -707,10 +675,8 @@ Role: End-to-end implementation
 Key Activities: Development, testing, through deployment, training and support.
 
 ### Safety Observation & Coaching Database
-
-Canada & USA
-
-2007
+Location: Canada & USA
+Year: 2007
 
 Business Areas: Safety
 
@@ -721,10 +687,8 @@ Role: End-to-end implementation
 Key Activities: Configuration, testing, through deployment, training and support.
 
 ### Potato Contracting & Receiving 2.0
-
-Canada, USA, Netherlands
-
-2005-2006
+Location: Canada, USA, Netherlands
+Year: 2005-2006
 
 Business Areas: Agronomy, Procurement, QA, Manufacturing, Finance, Supplier Management
 
@@ -735,10 +699,8 @@ Role: Development / Configuration / Reporting / Implementation / Training / Supp
 Key Activities: Development, testing, through deployment, training and support.
 
 ### Grower Management System
-
-Canada, USA, Netherlands
-
-2003
+Location: Canada, USA, Netherlands
+Year: 2003
 
 Business Areas: Agronomy, QA, Procurement
 
@@ -749,10 +711,8 @@ Role: End-to-end implementation
 Key Activities: Development, testing, through deployment, training and support.
 
 ### Potato Database
-
-Canada, USA, France, Netherlands
-
-2001-2004
+Location: Canada, USA, France, Netherlands
+Year: 2001-2004
 
 Business Areas: Agronomy, Procurement, QA, Manufacturing, Finance, Supplier Management
 
@@ -763,10 +723,8 @@ Role: End-to-end implementation
 Key Activities: Development, testing, through deployment, training and support. Rapidly learned a new database technology while developing the solution after a brief initial introduction from a colleague. Within approximately six months, independently travelled to France to implement the solution and train users.
 
 ### Potato Contracting & Receiving
-
-United Kingdom, South Africa, Canada
-
-2000-2001
+Location: United Kingdom, South Africa, Canada
+Year: 2000-2001
 
 Business Areas: Agronomy, Procurement, QA, Manufacturing, Finance, Supplier Management
 

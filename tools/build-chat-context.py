@@ -4,22 +4,21 @@ Run from the repo root whenever the website pages or the resume PDF change:
 
     python tools/build-chat-context.py
 
-It writes two plain-text files that api/src/context/systemPrompt.js reads:
-  - api/src/context/website.txt     (text of the 4 main pages)
-  - api/src/context/resume-pdf.txt  (text of public/daniel-taylor-resume.pdf)
+It writes api/src/context/website.txt (text of the 4 main pages), which
+api/src/context/systemPrompt.js reads.
+
+Most of the resume PDF repeats the website, so to save tokens the chatbot only
+gets the PDF's extra facts, kept by hand in api/src/context/resume-pdf-extras.txt.
+When the PDF changes, compare it with the website (e.g. with Poppler's
+`pdftotext -layout public/daniel-taylor-resume.pdf -`) and update that file.
 
 api/src/context/bio.txt (Dan's personal bio) is edited by hand, not generated.
 
-Needs only Python's standard library, plus Poppler's `pdftotext` for the PDF
-(on this machine: C:/ProgramData/chocolatey/bin/pdftotext.exe). This is a
-maintenance helper only: it is not deployed and the website does not use it.
+Needs only Python's standard library. This is a maintenance helper only: it is not deployed and the website does not use it.
 """
 
 import os
 import re
-import shutil
-import subprocess
-import sys
 from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -116,35 +115,21 @@ def page_text(filename, keep_footer):
     return p.text()
 
 
-def find_pdftotext():
-    for cand in ("C:/ProgramData/chocolatey/bin/pdftotext.exe", shutil.which("pdftotext")):
-        if cand and os.path.exists(cand):
-            return cand
-    sys.exit("pdftotext not found: install Poppler (choco install poppler)")
-
-
 def main():
     parts = []
     for i, (title, filename) in enumerate(PAGES):
-        parts.append(f"==== {title} ====\n\n{page_text(filename, keep_footer=(i == 0))}")
+        text = page_text(filename, keep_footer=(i == 0))
+        if filename == "projects.html":
+            # project cards show location and year as bare tags; label them so
+            # the chatbot reads them reliably
+            text = re.sub(r"(### .+)\n\n(.+)\n\n(\d{4}(?:-\d{4})?)\n",
+                          r"\1\nLocation: \2\nYear: \3\n", text)
+        parts.append(f"==== {title} ====\n\n{text}")
     website = "\n\n\n".join(parts) + "\n"
     with open(os.path.join(OUT_DIR, "website.txt"), "w", encoding="utf-8", newline="\n") as f:
         f.write(website)
 
-    pdf = subprocess.run(
-        [find_pdftotext(), "-layout", "-enc", "UTF-8",
-         os.path.join(PUBLIC, "daniel-taylor-resume.pdf"), "-"],
-        capture_output=True, check=True).stdout.decode("utf-8")
-    pdf = pdf.replace("\f", "\n")
-    pdf = "\n".join(line.rstrip() for line in pdf.splitlines())
-    pdf = re.sub(r"\n{3,}", "\n\n", pdf).strip() + "\n"
-    # Keep Dan's phone number out of the chatbot: point to the PDF instead.
-    pdf = re.sub(r"Mobile/WhatsApp:\s*\+?[\d ()-]{7,}",
-                 "Mobile/WhatsApp: (number on the downloadable resume PDF)", pdf)
-    with open(os.path.join(OUT_DIR, "resume-pdf.txt"), "w", encoding="utf-8", newline="\n") as f:
-        f.write(pdf)
-
-    for name in ("website.txt", "resume-pdf.txt", "bio.txt"):
+    for name in ("website.txt", "resume-pdf-extras.txt", "bio.txt"):
         path = os.path.join(OUT_DIR, name)
         if os.path.exists(path):
             n = os.path.getsize(path)

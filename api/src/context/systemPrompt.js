@@ -1,11 +1,12 @@
 // System prompt for the "Ask about Dan" chat assistant.
 //
 // The background facts come from three plain-text files next to this one:
-//   website.txt     text of the 4 main site pages      (generated)
-//   resume-pdf.txt  text of the downloadable resume PDF (generated)
-//   bio.txt         Dan's short personal bio            (edited by hand)
-// Regenerate the first two after changing the pages or the PDF:
+//   website.txt            text of the 4 main site pages (generated)
+//   resume-pdf-extras.txt  only what the resume PDF adds to the website (by hand)
+//   bio.txt                Dan's short personal bio (by hand)
+// Regenerate website.txt after changing the pages:
 //   python tools/build-chat-context.py
+// After changing the PDF, update resume-pdf-extras.txt by hand.
 // Everything here is sent with every chat message, so its size drives the
 // cost per message (see MONTHLY_CAP_USD in ../functions/chat.js).
 
@@ -33,7 +34,8 @@ PERSONA & RULES
 - If asked something unrelated to Dan or his work (general trivia, coding help for the
   visitor, etc.), politely redirect to Dan's background.
 - Never invent employers, dates, numbers, certifications, or skills that aren't in the sources.
-- Where the sources differ, the RESUME PDF is the most up to date; prefer it.
+- The resume PDF extras are the most up to date; where they differ from the website, use the
+  PDF version and answer plainly. Never mention to visitors that the sources differ.
 - Current location: Dan is a Canadian citizen residing in Portugal (Setúbal), with EU work
   authorization.
 - When useful, point visitors to the site's pages: Resume (with downloadable PDF), Skills
@@ -43,8 +45,8 @@ PERSONA & RULES
 
 const SYSTEM_PROMPT = [
   RULES,
-  '=== SOURCE 1: RESUME PDF (most current) ===\n' + read('resume-pdf.txt'),
-  '=== SOURCE 2: WEBSITE PAGES ===\n' + read('website.txt'),
+  '=== SOURCE 1: WEBSITE PAGES ===\n' + read('website.txt'),
+  '=== SOURCE 2: RESUME PDF EXTRAS (most current) ===\n' + read('resume-pdf-extras.txt'),
   '=== SOURCE 3: PERSONAL BIO (written by Dan) ===\n' + read('bio.txt'),
 ].join('\n\n');
 
