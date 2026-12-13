@@ -1,0 +1,183 @@
+DANIEL P. TAYLOR • SIMPLIFY • ALIGN • DELIVER
+
+                                                     Daniel P. Taylor
+                                     Enterprise Applications, Product & Solution Delivery
+                                                   Setúbal, Portugal | EU Work Authorization
+                                     English (Fluent) | French (Working Proficiency) | Portuguese (Beginner)
+                              dantaylor6248@gmail.com | Mobile/WhatsApp: (number on the downloadable resume PDF)| LinkedIn Profile
+
+EDUCATION
+Bachelor of Science (BSc) — Double Major in Applied Mathematics & Theoretical Physics, University of New Brunswick, Canada
+Bachelor of Education (BEd) — Mathematics, Physics & General Science, Certified Teacher, University of New Brunswick, Canada
+
+PROFESSIONAL CERTIFICATIONS & LEADERSHIP DEVELOPMENT
+Aha! Product Management Professional Certificate — 2026
+ServiceNow Certified System Administrator (CSA) — 2026
+Microsoft Certified: AI Business Professional — 2026
+Microsoft Certified: Azure Fundamentals (AZ-900) — 2026
+BPMN 2.0 Foundation and Practitioner (Levels 1 & 2) — 2022
+Management Development Program — University of New Brunswick — 2007 | Eight-month program
+
+PROFESSIONAL SUMMARY
+Enterprise technology professional with over 25 years of experience leading enterprise business applications, data platforms, and digital
+transformation initiatives across highly regulated global organizations. Recognized for building trusted partnerships between business and
+technology teams, driving product strategy, and delivering scalable, high-impact solutions. Certified ServiceNow System Administrator
+(CSA), Microsoft Azure Fundamentals (AZ-900), and Microsoft AI Business Professional, proactively preparing for the next generation of AI-
+enabled enterprise platforms through continuous learning and hands-on exploration of emerging AI technologies.
+
+CORE ENTERPRISE & LEADERSHIP CAPABILITIES
+Enterprise Architecture & Technology Strategy • Agile Product Delivery (Scrum & Hybrid) • Technology Roadmaps & Platform Modernization • Risk,
+Dependency & Release Management • Enterprise Platform & Product Delivery • Change Management & User Adoption • Business Analysis &
+Requirements Management • Business Process Analysis & Improvement • Stakeholder & Executive Engagement • Data Quality, Governance & Validation
+• Business–Technology Translation & Solution Delivery • Cross-Functional Team Leadership • Testing, UAT & Operational Readiness
+
+SELECTED PROFESSIONAL EXPERIENCE
+BNP Paribas, Portugal — Senior Business Application Manager / Product Owner (2024 – Present)
+• Own BNP Paribas' global HR salary and headcount consolidation platform for 180,000+ employees across 64 countries, managing the
+  monthly data cycle from global submissions and validation through distribution to dozens of downstream Finance, HR, Risk, planning,
+  and reporting systems.
+• Govern time-critical month-end processing across hundreds of sites, coordinating submissions, corrections, sequential dependencies,
+  final Global Report distribution, and resolution of issues affecting downstream reporting.
+• Drive data-quality improvement through an Access-based validation solution with 12 exception reports that identify workforce-data
+  errors, support remediation with source/payroll teams, and improve global headcount accuracy.
+• Serve as designated ServiceNow SME/SPOC for ~25 Business Application Managers and 4 Tool Managers across Portugal and Belgium,
+  providing process guidance, reporting, troubleshooting, knowledge transfer, and change/configuration coordination.
+• Lead business-side ServiceNow onboarding for HR teams by translating requirements and coordinating development, testing, training,
+  and rollout; created KPIs/dashboards, analyzes anomalies, and present monthly performance reporting to HR leadership.
+
+Independent Consultant, Portugal — Product & Technical Delivery, MVP Development (2023 – 2026)
+• Contribute to early product concept development, feasibility assessment, and delivery planning for a pre-launch social media platform,
+  including scope definition, feature prioritization, and alignment on high-level technical approach.
+• Leverage Claude Code, modern AI development tools, and full-stack implementation to accelerate MVP delivery, prototyping, product
+  validation, and technical execution.
+• Use prototyping and development work to inform prioritization and product decisions, validate architectural direction, and support
+  iterative feature delivery.
+• Work closely with the founder and engineering collaborators to align product intent with technical execution, shaping delivery trade-offs
+  and implementation decisions.
+
+McCain Foods, Canada — Product Architect / Senior Business Analyst (2008 – 2023)
+• Led enterprise digital transformation initiatives across McCain Foods’ global SAP ERP modernization, Digital Agriculture platform, North
+  American Payroll transformation, Global Procurement implementation, and Azure cloud modernization across Finance, HR,
+  Procurement, Manufacturing, Supply Chain, Customer Service, and Sales.
+• Served as Product Architect for enterprise web and mobile Digital Agriculture platforms, fulfilling Product Owner functions including
+  backlog prioritization, stakeholder engagement, feature definition, and delivery of mission-critical capabilities supporting approximately
+  $1.5 billion in annual raw material procurement.
+• Led North American customer and pricing data migration for McCain's global SAP ERP transformation, designing
+  repeatable Excel/VBA automation to consolidate, cleanse, standardize, validate, and convert complex customer master data from
+  multiple legacy systems supporting deployment across 150 countries, 7 global regions, and 40 application landscapes.
+
+                                                                                                                                         PAGE 1
+
+                                                                                              DANIEL P. TAYLOR • SIMPLIFY • ALIGN • DELIVER
+
+• Led enterprise UAT, integration testing, and go-live support for UKG Payroll and Coupa Procurement implementations, coordinating
+  business stakeholders, super users, vendors, and cross-functional delivery teams to drive successful user adoption and operational
+  readiness.
+• Provided project leadership across enterprise transformation initiatives by leading the onboarding of Infosys while partnering with
+  Deloitte, KPMG, Cognizant, and cross-functional teams to resolve technical dependencies, coordinate enterprise delivery, and align
+  implementation with business priorities.
+• Modernized enterprise reporting and analytics through migration of legacy SQL Server data warehouses to Microsoft Azure SQL,
+  Informatica Cloud, and Power BI, enabling self-service reporting while retiring unsupported infrastructure.
+• Recognized by business and technology leaders as a trusted advisor for simplifying complex enterprise challenges, modernizing legacy
+  platforms, and delivering practical business outcomes across global operations.
+
+SELECTED TECHNICAL SKILLS & ENTERPRISE EXPERIENCE
+Enterprise Platforms & Business Systems: ServiceNow (CSA Certified) — 7 years | SAP – Data, Finance, Procurement & HR — 7 years |
+SAP SuccessFactors — 2 years | SAP Ariba — 2 years | SAP Concur — 3 years | Coupa — 2 years | UKG / UltiPro — 4 years | Salesforce — 2
+years | EBX5 — 2 years | OutSystems — 3 years | BluJay TMS — 1 year | Legacy Platforms — 5+ years
+
+Cloud, Data, AI & Engineering: Microsoft Azure (AZ-900 Certified) — 3+ years | Azure Function Apps — 2 years | Azure SQL — 3 years |
+Azure Synapse Analytics — 1 year | Azure DevOps — 3 years | SQL / Microsoft SQL Server — 20+ years | Informatica Cloud — 2 years |
+Power BI — 3 years | PostgreSQL / Supabase — 1 year | API Integration — 3+ years | Data Integration — 15+ years | Data Migration /
+Conversion — 15+ years | Data Governance — 15 years | Cloud Migration / Modernization — 3+ years | Microsoft AI Business Professional
+(Certified) — 1 year | Microsoft Copilot — 1 year | Claude AI — 1 year | Claude Code — 1 year
+
+Development, Data & Productivity Tools: Visual Studio / VS Code — 6 years | Git / GitHub — 3 years | Jira / Confluence — 2 years |
+JavaScript / VBScript — 4 years | VBA — 20+ years | Microsoft Access — 20+ years | IBM DB2 / RPG ILE — 5 years | Teradata — 3 years |
+MicroStrategy — 4 years | Business Objects / Crystal Reports — 10 years | HTML — 5 years | ASP.NET — 4 years | JSON — 2 years | OOP —
+4 years | CI/CD — 1 year | React / Node.js — 1 year | CSS — 1 year | Python / Postman / AWS / MongoDB — Training | Microsoft Office / Visio
+/ Project — 20+ years | Teams / OneDrive — 6 years | Zoom / FileZilla — 3 years | WordPress / Elementor / Google Drive — 1 year | HP ALM
+— 4+ years | Fortran — 2 years
+
+Product, Business Analysis & Delivery: Product Ownership / Product Owner Functions — 10+ years | Backlog & Enhancement
+Management — 20+ years | Roadmap / Application Planning — 2 years | Business Analysis — 20+ years | Requirements Management /
+Elicitation — 20+ years | Project Management / Delivery Coordination — 15+ years | SDLC — 20+ years | Agile / Scrum — 5+ years | Kanban
+— 2 years | UAT — 20+ years | Process Analysis / Continuous Improvement — 15+ years | Release / Deployment Planning — 10+ years |
+Implementation / Deployment — 20+ years | BPMN 2.0 — Foundation and Practitioner (Levels 1 & 2) | Quality Assurance / Software Testing
+— 20+ years | KPI Development & Performance Reporting — 2+ years
+
+Application, Architecture & Service Management: Enterprise Platform Ownership / Management — 7+ years | Application Management —
+15 years | Platform Governance — 5+ years | Production Support — 20+ years | Incident Management — 20+ years | Problem Management
+— 3+ years | Change Management — 10 years | Service Management — 7+ years | Solution Design — 10+ years | Product Architecture — 5+
+years | Enterprise Architecture Collaboration — 5 years | Systems Integration — 15+ years
+
+Leadership & Enterprise Delivery: Stakeholder Management — 20+ years | Vendor / Partner Management — 5+ years | Cross-Functional
+Leadership — 15+ years | Global Enterprise Delivery — 20+ years | Digital Transformation — 10+ years | Technical Documentation — 20+
+years | Influence Without Authority — 15+ years | Knowledge Transfer & Training — 15+ years
+
+SELECTED ENTERPRISE PROJECTS & IMPLEMENTATIONS
+2024 — Global BNP Paribas HR Data & ServiceNow Platforms — HR, Finance, Risk, Reporting & Technology — Senior Business
+Application Manager / Product Owner — Global HR data operations and ServiceNow platform ownership supporting 180,000+ employees
+across 64 countries; data-quality controls, downstream distribution, KPI/dashboard development, cross-team SME support, and onboarding
+of additional HR teams.
+
+2022 — Global Azure Data / Application Modernization — Enterprise Data | Reporting | Applications — Product Owner | Architecture
+collaboration | Third-party delivery management — Migrated a 20-year-old SQL 2000 Analysis Services data warehouse and 20 years of
+historical data to Azure/cloud reporting capabilities.
+
+2021 — Global Digital Agriculture Platform — Agriculture, Procurement, Manufacturing, Supply Chain — Product Architect | Product
+Owner functions | Third-party team leadership — Web/mobile enterprise platform supporting raw-material procurement and agricultural
+operations; included modernization of an aging MVP mobile app and migration to the integrated data model.
+
+2019 — Canada & USA → Global Coupa — Procurement, Finance, Supplier Management — Testing | Integration | Reporting | Support —
+Source-to-pay procurement implementation, initially North America and subsequently global rollout.
+
+2018 — Canada Integrated Supply Chain Finance – Month-End Reporting Automation — Supply Chain, Finance, Business Intelligence —
+Senior Business Analyst | Requirements & Testing Lead — Automated 15 month-end spend/finance reports previously produced manually in
+Excel using Teradata and MicroStrategy.
+
+2018 — Canada & USA ServiceNow — IT | Service Management — Testing | Workflow Requirements | Support — ServiceNow used for IT
+ticket tracking, incidents, changes and problems.
+
+2016 — Canada & USA UKG / UltiPro Payroll — Payroll, HR, Finance — Technical setup | Data conversion | SAP integration | Support —
+SaaS payroll implementation for approximately 10,000 North American employees.
+
+                                                                                                                                     PAGE 2
+
+                                                                                             DANIEL P. TAYLOR • SIMPLIFY • ALIGN • DELIVER
+2015 — Canada & USA SAP SuccessFactors — HR | HCM — Requirements | Testing | Support — North American HR/HCM
+implementation.
+
+2012 — Canada & USA → Global SAP Customer & Pricing Master Data Migration — Enterprise | Customer Master Data | Finance | Sales
+— Data conversion | validation | support — Enterprise SAP modernization involving customer and pricing master-data migration.
+
+2011 — Canada BluJay TMS — Logistics, Finance, Procurement — Data conversion | Support — Transportation management system
+implementation.
+
+2010 — Canada Salesforce — Sales — Testing | Training | Support — Sales activity planning and reporting solution.
+
+2009 — USA SYSCO Category Management / Insights — Sales, Category Management, Business Intelligence — Senior Business Analyst |
+Solution & Data Delivery — Integrated external food-service market data into the enterprise data warehouse and automated category-
+management reporting and insights.
+
+2008 — Canada & USA KPI Reporting — Customer Service — End-to-end implementation — Reporting solution to track customer-
+service/order KPIs. SQL Server, DTS and MicroStrategy.
+
+2007 — Canada & USA Safety Observation & Coaching Database — Safety — End-to-end implementation — Management application to
+prompt/track safety observations and monitor coaching improvements.
+
+2005-2006 — Canada, USA, Netherlands Potato Contracting & Receiving 2.0 — Agronomy, Procurement, QA, Manufacturing, Finance,
+Supplier Management — Development | Configuration | Reporting | Implementation |Training | Support — Enhanced re-write of In-House
+End-to-end source-to-pay solution for specialized high-volume raw-material procurement.
+
+2003 — Canada, USA, Netherlands Grower Management System — Agronomy, QA, Procurement — End-to-end implementation —
+Supplier-management CRM supporting Potato Contracting and Receiving functions.
+
+2001-2004 — Canada, USA, France, Netherlands Potato Database — Agronomy, Procurement, QA, Manufacturing, Finance, Supplier
+Management — End-to-end implementation — Data warehouse and reporting solution supporting specialized procurement.
+
+2000-2001 — United Kingdom, South Africa, Canada Potato Contracting & Receiving — Agronomy, Procurement, QA, Manufacturing,
+Finance, Supplier Management — Development | Configuration | Reporting | Implementation |Training | Support — In-House End-to-end
+source-to-pay solution for specialized high-volume raw-material procurement.
+
+                                                                                                                                   PAGE 3
