@@ -379,6 +379,8 @@ Beginner
 
 | Implementation / Deployment | 20+ years | Led or participated in global software implementations across Agriculture, Finance, HR, Payroll, Procurement, Safety, Logistics, Sales and enterprise IT. Current BNP responsibilities include business-side ServiceNow onboarding/implementation coordination for additional HR teams. | Expert
 
+| Kanban | 2 years | Used Kanban boards to visualize, prioritize and track work in progress alongside Agile delivery. | Intermediate
+
 | Process Analysis / Continuous Improvement | 15+ years | Led or participated in global software implementations across Agriculture, Finance, HR, Payroll, Procurement, Safety, Logistics, Sales and enterprise IT. Current BNP responsibilities include business-side ServiceNow onboarding/implementation coordination for additional HR teams. | Expert
 
 | Product Ownership / Product Owner Functions | 10+ years | Backlog prioritization, requirements, stakeholder alignment, feature definition and delivery across enterprise platforms, including Digital Agriculture and current ServiceNow responsibilities. | Advanced
