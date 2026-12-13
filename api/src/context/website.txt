@@ -425,7 +425,7 @@ Beginner
 
 | Incident Management | 20+ years | Monitored and managed incident processes for supported business areas and enterprise applications. | Advanced
 
-| KPI Development, Dashboards & Performance Reporting | 15+ years | Defined KPIs, built dashboards/reporting and presented operational performance to business and management stakeholders. At BNP created ServiceNow KPIs and dashboards from scratch, analyzes trends/anomalies and presents monthly results to HR Tool Managers and their Director. | Advanced
+| KPI Development, Dashboards & Performance Reporting | 2+ years | Defined KPIs, built dashboards/reporting and presented operational performance to business and management stakeholders. At BNP created ServiceNow KPIs and dashboards from scratch, analyzes trends/anomalies and presents monthly results to HR Tool Managers and their Director. | Advanced
 
 | Platform Governance | 5+ years | Governance, standards, data quality, prioritization and platform decision-making in enterprise environments. At BNP identified inconsistent ServiceNow usage across teams and initiated a review aimed at documenting current practices, identifying best practices and creating common guidance. | Advanced
 
@@ -459,7 +459,7 @@ Beginner
 
 | Influence Without Authority | 15+ years | Leads delivery and improvement through expertise, credibility and stakeholder alignment rather than formal reporting authority; spans business teams, technical teams, peers and external partners. | Advanced
 
-| Knowledge Transfer / Training / User Enablement | 20+ years | Created documentation and training materials; delivered walkthroughs, Q&A, one-to-one guidance, troubleshooting and user training and enablement across enterprise implementations and platforms. | Advanced
+| Knowledge Transfer / Training / User Enablement | 15+ years | Created documentation and training materials; delivered walkthroughs, Q&A, one-to-one guidance, troubleshooting and user training and enablement across enterprise implementations and platforms. | Advanced
 
 | Operational Cycle & Dependency Management | 10+ years | Coordinates deadline-driven enterprise processing cycles, sequencing, dependencies, exception handling and downstream readiness. At BNP manages critical month-end data consolidation steps through final global report distribution. | Advanced
 
@@ -653,7 +653,7 @@ Role: Testing / Training / Support
 Key Activities: Business testing, training and post-implementation support.
 
 ### SYSCO Category Management / Insights
-Location: Canada
+Location: USA
 Year: 2009
 
 Business Areas: Sales, Category Management, Business Intelligence
